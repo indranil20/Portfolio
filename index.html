@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Outfit:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="icon" type="image/png" href="portfolio-logo.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -18,7 +19,7 @@
   <!-- ============ HEADER ============ -->
   <header class="header" id="header">
     <div class="container nav-wrap">
-      <a href="#home" class="logo">i<span>B</span></a>
+      <a href="#home" class="logo"><img src="portfolio-logo.png" alt="Indranil Biswas" class="logo-img"></a>
 
       <nav class="nav" id="nav">
         <a href="#home" class="active">Home</a>
@@ -42,7 +43,7 @@
           <p class="eyebrow-lg">Hello, I'm</p>
           <h1 class="hero-name">Indranil <span>Biswas</span></h1>
           <p class="hero-role">Web &amp; UI/UX Designer</p>
-          <p class="hero-desc">I design and build responsive, pixel-perfect, and user-friendly websites by combining creative design with frontend development.</p>
+          <p class="hero-desc">I design and build responsive, pixel-perfect, and user-friendly websites by combining creative design with HTML developer.</p>
 
           <div class="hero-actions">
             <a href="#projects" class="btn btn-dark">View My Work <i class="fa-solid fa-arrow-right"></i></a>
@@ -63,18 +64,24 @@
           </p>
 
           <div class="hero-blob">
-            <svg viewBox="0 0 500 520" class="blob-svg" aria-hidden="true">
+            <svg viewBox="0 0 500 520" class="blob-svg" role="img" aria-label="Indranil Biswas">
+              <defs>
+                <clipPath id="blobClip">
+                  <path d="M260 20c90-10 190 40 210 140s-20 140-40 220-110 140-220 120S40 420 30 320 60 140 120 80 200 26 260 20z" />
+                  <rect x="-100" y="-200" width="700" height="520" />
+                </clipPath>
+              </defs>
               <path d="M260 20c90-10 190 40 210 140s-20 140-40 220-110 140-220 120S40 420 30 320 60 140 120 80 200 26 260 20z" fill="#103c3d"/>
               <path d="M90 300c-20-110 40-230 170-250" fill="none" stroke="#f47a1f" stroke-width="3" stroke-linecap="round"/>
               <path d="M420 330c20 90-60 150-160 160" fill="none" stroke="#f47a1f" stroke-width="3" stroke-linecap="round"/>
+              <image href="indranil.png" x="0" y="-50" width="517" height="560" clip-path="url(#blobClip)" />
             </svg>
-            <img src="indra.png" alt="Indranil Biswas" class="hero-img" />
             <span class="spark"><svg viewBox="0 0 40 20"><path d="M2 18 L10 4 L18 14 L26 2 L34 16" /></svg></span>
           </div>
 
           <div class="float-cards">
             <div class="float-card"><i class="fa-solid fa-pen"></i><span>UI/UX<br />Design</span></div>
-            <div class="float-card"><i class="fa-solid fa-code"></i><span>Frontend<br />Development</span></div>
+            <div class="float-card"><i class="fa-solid fa-code"></i><span>HTML<br />Developer</span></div>
             <div class="float-card"><i class="fa-solid fa-palette"></i><span>Creative<br />Design</span></div>
           </div>
 
@@ -92,11 +99,11 @@
         <div class="about-head">
           <p class="eyebrow light">About me</p>
           <h2 class="section-title light">A little<br />about me</h2>
-          <div class="exp-badge"><strong>2+</strong><span>Years<br />Experience</span></div>
+          <div class="exp-badge"><strong id="expYears">2+</strong><span>Years<br />Experience</span></div>
         </div>
 
         <div class="about-text">
-          <p>I'm a result-oriented Web &amp; UI/UX Designer with 2+ years of combined industry and teaching experience.</p>
+          <p>I'm a result-oriented Web &amp; UI/UX Designer with <span id="expTextYears">2+</span> years of combined industry and teaching experience.</p>
           <p>I specialize in creating responsive, pixel-perfect websites using HTML, CSS, Bootstrap, and modern design tools.</p>
           <p>I enjoy transforming creative design concepts into functional web pages while focusing on user experience, visual consistency, and usability.</p>
 
@@ -124,7 +131,7 @@
         </div>
 
         <div class="skill-card">
-          <h3><i class="fa-solid fa-code"></i> Frontend Development</h3>
+          <h3><i class="fa-solid fa-code"></i> HTML developer</h3>
           <div class="skill-icons">
             <div class="skill"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
             <div class="skill"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
@@ -175,16 +182,48 @@
 
         <div class="project-track" id="projectTrack">
           <article class="project">
-            <div class="thumb" style="--c1:#1d4f8a;--c2:#7fb2e5"><span>Reliable Drainage Solutions You Can Rely On</span></div>
-            <div class="project-info"><div><h3>Just Drains</h3><p>Website Design &amp; Development</p></div><a href="https://justdrains.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+            <div class="thumb" style="--c1:#12202b;--c2:#f47a1f"><span>Skills Over Resumes</span></div>
+            <div class="project-info"><div><h3>Unresume</h3><p>Website Design &amp; Development</p></div><a href="https://indranil20.github.io/Unresume-skills_over_resumes/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
           </article>
           <article class="project">
             <div class="thumb" style="--c1:#ffd1e1;--c2:#f2709c"><span>Trendy Fashion For Every You</span></div>
             <div class="project-info"><div><h3>Pink Umbrella</h3><p>Ecommerce Website Design</p></div><a href="https://pinkumbrella.net/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
           </article>
           <article class="project">
+            <div class="thumb" style="--c1:#1a237e;--c2:#e8b84b"><span>Nurturing Minds, Building Futures</span></div>
+            <div class="project-info"><div><h3>Bajoriya High School</h3><p>Website Design &amp; Development</p></div><a href="https://underconstruction.net.in/bajoriya-high-school/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#0a2f4a;--c2:#1a7fc1"><span>Smart Solutions For Business Growth</span></div>
+            <div class="project-info"><div><h3>ACB Tech Consulting</h3><p>Website Design &amp; Development</p></div><a href="https://www.acbtechconsulting.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#1a3a2e;--c2:#38a169"><span>United For Better Solutions</span></div>
+            <div class="project-info"><div><h3>Unison</h3><p>Website Design &amp; Development</p></div><a href="https://underconstruction.net.in/Unison/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#7b1a0e;--c2:#f4a460"><span>A Sacred Place Of Peace &amp; Devotion</span></div>
+            <div class="project-info"><div><h3>Mahamaya Dham Gayeshpur</h3><p>Website Design &amp; Development</p></div><a href="https://www.mahamayadhamgayeshpur.org/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#3a1670;--c2:#f2a23a"><span>Creative Learning, Magical Results</span></div>
+            <div class="project-info"><div><h3>Magic Zone India</h3><p>Website Design &amp; Development</p></div><a href="https://magic.underconstruction.net.in/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#f4ece2;--c2:#b98b62"><span>Curated Decor For Your Home</span></div>
+            <div class="project-info"><div><h3>Decor Hub</h3><p>Website Design Project</p></div><a href="https://decorhub99.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
             <div class="thumb" style="--c1:#1f2a20;--c2:#b8872f"><span>Timeless Elegance For Every You</span></div>
             <div class="project-info"><div><h3>All Love Collections</h3><p>Website Design &amp; UI/UX</p></div><a href="https://www.alllovecollections.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#0d1b3d;--c2:#3d6fd1"><span>Home Appliances For Modern Living</span></div>
+            <div class="project-info"><div><h3>KK Appliances LLC</h3><p>Website Design &amp; Development</p></div><a href="https://kkappliancesllc.bizzrus.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </article>
+          <article class="project">
+            <div class="thumb" style="--c1:#1d4f8a;--c2:#7fb2e5"><span>Reliable Drainage Solutions You Can Rely On</span></div>
+            <div class="project-info"><div><h3>Just Drains</h3><p>Website Design &amp; Development</p></div><a href="https://justdrains.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
           </article>
           <article class="project">
             <div class="thumb" style="--c1:#e9f3ff;--c2:#6aa8e8"><span>Learn. Grow. Transform.</span></div>
@@ -193,18 +232,6 @@
           <article class="project">
             <div class="thumb" style="--c1:#2c5aa0;--c2:#9cc3f0"><span>Confidence Starts With Communication</span></div>
             <div class="project-info"><div><h3>Alan Baptist</h3><p>Personal Portfolio &amp; Branding</p></div><a href="https://alanbaptist.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-          </article>
-          <article class="project">
-            <div class="thumb" style="--c1:#0d1b3d;--c2:#3d6fd1"><span>Home Appliances For Modern Living</span></div>
-            <div class="project-info"><div><h3>KK Appliances LLC</h3><p>Website Design &amp; Development</p></div><a href="https://kkappliancesllc.bizzrus.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-          </article>
-          <article class="project">
-            <div class="thumb" style="--c1:#f4ece2;--c2:#b98b62"><span>Curated Decor For Your Home</span></div>
-            <div class="project-info"><div><h3>Decor Hub</h3><p>Website Design Project</p></div><a href="https://underconstruction.net.in/decor_hub/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-          </article>
-          <article class="project">
-            <div class="thumb" style="--c1:#3a1670;--c2:#f2a23a"><span>Creative Learning, Magical Results</span></div>
-            <div class="project-info"><div><h3>Magic Zone India</h3><p>Website Design &amp; Development</p></div><a href="https://magiczoneindia.com/" target="_blank" rel="noopener" aria-label="Open project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
           </article>
         </div>
       </div>
@@ -241,7 +268,7 @@
               <div>
                 <h3>Junior Web Designer</h3>
                 <p class="tl-org">Unizo Technologies</p>
-                <p>Worked on website design and frontend development projects.</p>
+                <p>Worked on website design and HTML developer projects.</p>
               </div>
             </div>
           </div>
@@ -253,7 +280,7 @@
               <div>
                 <h3>Web Design Faculty</h3>
                 <p class="tl-org">Science.AI</p>
-                <p>Taught web design and frontend development to students.</p>
+                <p>Taught web design and HTML developer to students.</p>
               </div>
             </div>
           </div>
@@ -302,9 +329,9 @@
         <div class="lang">
           <p class="eyebrow small">Languages</p>
           <div class="pills">
-            <span class="pill"><span class="flag flag-bd"></span>Bengali</span>
-            <span class="pill"><span class="flag flag-in"></span>Hindi</span>
-            <span class="pill"><span class="flag flag-us"></span>English</span>
+            <span class="pill">Bengali</span>
+            <span class="pill">Hindi</span>
+            <span class="pill">English</span>
           </div>
         </div>
         <p class="script script-extras">Good<br />Design<br />Better<br />Experiences</p>
@@ -351,7 +378,7 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <a href="#home" class="logo light">i<span>B</span></a>
+        <a href="#home" class="logo"><img src="portfolio-logo-light.png" alt="Indranil Biswas" class="logo-img"></a>
         <div><strong>Indranil Biswas</strong><small>Web &amp; UI/UX Designer</small></div>
       </div>
       <nav class="footer-nav">

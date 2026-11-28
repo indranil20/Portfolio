@@ -107,10 +107,11 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 
 .logo {
   font-family: var(--font-head); font-weight: 800; font-size: 1.8rem;
-  color: var(--teal); letter-spacing: -1px;
+  color: var(--teal); letter-spacing: -1px; display: flex; align-items: center;
 }
 .logo span { color: var(--teal); position: relative; }
 .logo.light, .logo.light span { color: var(--white); }
+.logo-img { height: 48px; width: auto; display: block; }
 
 .nav { display: flex; gap: 34px; }
 .nav a { font-size: .85rem; font-weight: 500; position: relative; padding: 6px 0; }
@@ -123,7 +124,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 .menu-toggle { display: none; font-size: 1.4rem; color: var(--teal); }
 
 /* ================= HERO ================= */
-.hero { padding: 40px 0 70px; overflow: hidden; }
+.hero { padding: 40px 0 0; overflow: visible; }
 .hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 20px; }
 
 .eyebrow-lg { font-size: .85rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; }
@@ -141,15 +142,10 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 .socials { display: flex; gap: 22px; font-size: 1.35rem; color: var(--teal); }
 .socials a:hover { color: var(--orange); }
 
-.hero-visual { position: relative; min-height: 560px; }
+.hero-visual { position: relative; min-height: 580px; }
 .hero-blob { position: absolute; inset: 0 60px 0 40px; }
-.blob-svg { position: absolute; width: 100%; height: 92%; top: 6%; }
-.hero-img {
-  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
-  height: 100%; width: auto; object-fit: contain;
-  filter: drop-shadow(0 20px 25px rgba(0,0,0,.18));
-}
-.spark { position: absolute; top: 2%; left: 34%; width: 34px; }
+.blob-svg { position: absolute; width: 100%; height: 92%; top: 6%; overflow: visible; }
+.spark { position: absolute; top: 2%; left: 30%; width: 34px; }
 .spark path { fill: none; stroke: var(--orange); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 
 .script-left { position: absolute; top: 2%; left: -10px; z-index: 2; }
@@ -172,7 +168,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 @keyframes float { 50% { translate: 0 -8px; } }
 
 /* ================= ABOUT ================= */
-.about { padding: 130px 0 140px; }
+.about { padding: 130px 0 140px; position: relative; z-index: 1; margin-top: -2px; }
 .about-grid {
   display: grid; grid-template-columns: 0.9fr 1.3fr;
   gap: 50px 60px; align-items: center;
@@ -260,10 +256,13 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 }
 .project-track::-webkit-scrollbar { display: none; }
 /* track flows column-first; keep cards 1–4 on the top row, 5–8 below */
-.project:nth-child(1) { order: 1; } .project:nth-child(5) { order: 2; }
-.project:nth-child(2) { order: 3; } .project:nth-child(6) { order: 4; }
-.project:nth-child(3) { order: 5; } .project:nth-child(7) { order: 6; }
-.project:nth-child(4) { order: 7; } .project:nth-child(8) { order: 8; }
+.project:nth-child(1)  { order: 1;  } .project:nth-child(8)  { order: 2;  }
+.project:nth-child(2)  { order: 3;  } .project:nth-child(9)  { order: 4;  }
+.project:nth-child(3)  { order: 5;  } .project:nth-child(10) { order: 6;  }
+.project:nth-child(4)  { order: 7;  } .project:nth-child(11) { order: 8;  }
+.project:nth-child(5)  { order: 9;  } .project:nth-child(12) { order: 10; }
+.project:nth-child(6)  { order: 11; } .project:nth-child(13) { order: 12; }
+.project:nth-child(7)  { order: 13; }
 
 .project {
   background: var(--white); border-radius: 10px; padding: 8px;
@@ -368,10 +367,6 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   transition: border-color .25s, color .25s;
 }
 .pill:hover { border-color: var(--orange); color: var(--orange); }
-.flag { width: 16px; height: 16px; border-radius: 50%; display: inline-block; }
-.flag-bd { background: radial-gradient(circle at 45% 50%, #f42a41 35%, #006a4e 37%); }
-.flag-in { background: linear-gradient(#ff9933 33%, #fff 33% 66%, #138808 66%); }
-.flag-us { background: repeating-linear-gradient(#b22234 0 2px, #fff 2px 4px); box-shadow: inset 7px 7px 0 0 #3c3b6e; }
 .script-extras { font-size: 1.4rem; }
 
 /* ================= CONTACT ================= */

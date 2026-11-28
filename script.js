@@ -63,3 +63,13 @@ revealEls.forEach((el) => observer.observe(el));
 
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Dynamic experience — update careerStart to your actual start date
+const careerStart = new Date("2024-01-01");
+const now = new Date();
+let years = now.getFullYear() - careerStart.getFullYear();
+const monthDiff = now.getMonth() - careerStart.getMonth();
+if (monthDiff < 0 || (monthDiff === 0 && now.getDate() < careerStart.getDate())) years--;
+const expStr = years + "+";
+document.getElementById("expYears").textContent = expStr;
+document.getElementById("expTextYears").textContent = expStr;
